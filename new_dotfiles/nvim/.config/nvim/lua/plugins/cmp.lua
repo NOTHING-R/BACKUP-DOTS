@@ -1,0 +1,97 @@
+return {}
+
+-- return {
+--   "hrsh7th/nvim-cmp",
+--   dependencies = {
+--     "hrsh7th/cmp-nvim-lsp",
+--     "hrsh7th/cmp-buffer",
+--     "hrsh7th/cmp-path",
+--     "saadparwaiz1/cmp_luasnip",
+--     "L3MON4D3/LuaSnip",
+--     "rafamadriz/friendly-snippets",
+--     "onsails/lspkind.nvim",
+--   },
+--   opts = function(_, opts)
+--     local cmp = require("cmp")
+--     local luasnip = require("luasnip")
+--     local lspkind = require("lspkind")
+--
+--     -- 🔥 snippet
+--     opts.snippet = {
+--       expand = function(args)
+--         luasnip.lsp_expand(args.body)
+--       end,
+--     }
+--
+--     -- 🔥 VS Code style preselect
+--     opts.preselect = cmp.PreselectMode.Item
+--
+--     -- 🔥 keymaps
+--     opts.mapping = cmp.mapping.preset.insert({
+--       ["<C-Space>"] = cmp.mapping.complete(),
+--
+--       -- Enter = confirm selected (VS Code style)
+--       ["<CR>"] = cmp.mapping.confirm({
+--         behavior = cmp.ConfirmBehavior.Replace,
+--         select = true,
+--       }),
+--
+--       -- Tab = confirm OR next
+--       ["<Tab>"] = cmp.mapping(function(fallback)
+--         if cmp.visible() then
+--           cmp.confirm({ select = true })
+--         elseif luasnip.expand_or_jumpable() then
+--           luasnip.expand_or_jump()
+--         else
+--           fallback()
+--         end
+--       end, { "i", "s" }),
+--
+--       ["<S-Tab>"] = cmp.mapping(function(fallback)
+--         if luasnip.jumpable(-1) then
+--           luasnip.jump(-1)
+--         else
+--           fallback()
+--         end
+--       end, { "i", "s" }),
+--     })
+--
+--     -- 🔥 sources (priority order matters)
+--     opts.sources = cmp.config.sources({
+--       { name = "nvim_lsp" },
+--       { name = "luasnip" },
+--       { name = "path" },
+--       { name = "buffer" },
+--     })
+--
+--     -- 🔥 sorting (best match top e)
+--     opts.sorting = {
+--       priority_weight = 2,
+--       comparators = {
+--         cmp.config.compare.offset,
+--         cmp.config.compare.exact,
+--         cmp.config.compare.score,
+--         cmp.config.compare.recently_used,
+--         cmp.config.compare.kind,
+--         cmp.config.compare.sort_text,
+--         cmp.config.compare.length,
+--         cmp.config.compare.order,
+--       },
+--     }
+--
+--     -- 🔥 UI (VS Code style icons)
+--     opts.formatting = {
+--       format = lspkind.cmp_format({
+--         mode = "symbol_text",
+--         maxwidth = 50,
+--       }),
+--     }
+--
+--     -- 🔥 experimental ghost text (VS Code inline suggestion feel)
+--     opts.experimental = {
+--       ghost_text = true,
+--     }
+--
+--     return opts
+--   end,
+-- }

@@ -1,0 +1,21 @@
+.notification {
+  margin: 6px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(30, 30, 46, 0.9);
+  color: #ffffff;
+}
+
+.notification.critical {
+  background: rgba(255, 80, 80, 0.9);
+}
+
+.notification-title {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.notification-body {
+  font-size: 12px;
+  opacity: 0.85;
+}

@@ -1,0 +1,109 @@
+{
+  "vscode-neovim.compositeKeys": {
+    "jj": {
+      "command": "vscode-neovim.lua",
+      "args": [
+        [
+          "local code = require('vscode')",
+          "code.action('vscode-neovim.escape')",
+          "code.action('workbench.action.files.save')"
+        ]
+      ]
+    }
+  },
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+  "vscode-neovim.useSystemClipboard": true,
+  "vscode-neovim.neovimClean": false,
+  "workbench.view.showQuietly": {
+    "workbench.panel.output": true,
+    "files.autoSave": "onFocusChange",
+  },
+  // Newly added
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+
+  "editor.renderLineHighlight": "none",
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.autoClosingBrackets": "always",
+  "editor.autoClosingQuotes": "always",
+  // setting for toggleing ui
+  "settings.cycle": [
+    {
+      "id": "toggleTabs",
+      "values": [
+        {
+          "workbench.editor.showTabs": "multiple"
+        },
+        {
+          "workbench.editor.showTabs": "none"
+        }
+      ]
+    },
+    {
+      "id": "toggleRelativeLineNumbers",
+      "values": [
+        {
+          "editor.lineNumbers": "relative"
+        },
+        {
+          "editor.lineNumbers": "off"
+        }
+      ]
+    },
+  ],
+  // My settings ends here 
+  "editor.scrollbar.vertical": "hidden",
+  "editor.scrollbar.horizontal": "hidden",
+  "workbench.editor.showTabs": "multiple",
+  "editor.lineNumbers": "relative",
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.minimap.enabled": false,
+  "breadcrumbs.enabled": false,
+  "window.titleBarStyle": "native",
+  "window.enableMenuBarMnemonics": false,
+  "window.customMenuBarAltFocus": false,
+  "editor.padding.top": 20,
+  "editor.padding.bottom": 40,
+  "editor.smoothScrolling": true,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.list.smoothScrolling": true,
+  "terminal.integrated.smoothScrolling": true,
+  "editor.cursorBlinking": "smooth",
+  "window.menuBarVisibility": "toggle",
+  "editor.stickyScroll.enabled": false,
+  "window.commandCenter": false,
+  "window.customTitleBarVisibility": "never",
+  "editor.mouseWheelZoom": true,
+  "files.saveConflictResolution": "overwriteFileOnDisk",
+  "workbench.colorTheme": "Tokyo Night",
+  
+//new added settings 
+  "editor.fontFamily": "JetBrainsMono Nerd Font, monospace",
+  "editor.fontSize": 15,
+  "editor.fontLigatures": true,
+  "editor.fontWeight": "400",
+  "editor.lineHeight": 1.6,
+  "editor.tokenColorCustomizations": {},
+  "oneDarkPro.bold": true,
+  "explorer.compactFolders": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "javascriptreact": false,
+    "javascript": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "typescript.experimental.useTsgo": true,
+  "workbench.activityBar.location": "hidden",
+  "[javascriptreact]": {
+    
+  },
+  "workbench.statusBar.visible": false
+}
